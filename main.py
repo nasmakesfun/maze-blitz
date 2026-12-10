@@ -39,28 +39,28 @@ def bfs(grid, s, e, w):
             for u in layer:
                 v = u - w
                 f = seen[v]
-                if f == 0:
+                if not f:
                     seen[v] = 1
                     aps(v)
                 elif f == 2:
                     return ds + de
                 v = u + w
                 f = seen[v]
-                if f == 0:
+                if not f:
                     seen[v] = 1
                     aps(v)
                 elif f == 2:
                     return ds + de
                 v = u - 1
                 f = seen[v]
-                if f == 0:
+                if not f:
                     seen[v] = 1
                     aps(v)
                 elif f == 2:
                     return ds + de
                 v = u + 1
                 f = seen[v]
-                if f == 0:
+                if not f:
                     seen[v] = 1
                     aps(v)
                 elif f == 2:
@@ -72,28 +72,28 @@ def bfs(grid, s, e, w):
             for u in layer:
                 v = u - w
                 f = seen[v]
-                if f == 0:
+                if not f:
                     seen[v] = 2
                     ape(v)
                 elif f == 1:
                     return ds + de
                 v = u + w
                 f = seen[v]
-                if f == 0:
+                if not f:
                     seen[v] = 2
                     ape(v)
                 elif f == 1:
                     return ds + de
                 v = u - 1
                 f = seen[v]
-                if f == 0:
+                if not f:
                     seen[v] = 2
                     ape(v)
                 elif f == 1:
                     return ds + de
                 v = u + 1
                 f = seen[v]
-                if f == 0:
+                if not f:
                     seen[v] = 2
                     ape(v)
                 elif f == 1:
